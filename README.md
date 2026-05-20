@@ -156,14 +156,6 @@ Currently exploring and building:
 
 ---
 
-# Experience
-
-## Artificial Intelligence Intern — Cantiliver.in
-
-Working on AI analytics systems, predictive workflows, intelligent dashboards, and scalable full-stack applications while gaining hands-on experience with deployment workflows, automation systems, and modern product engineering.
-
----
-
 # Philosophy
 
 I believe great technology should not only be technically strong but also meaningful, accessible, and capable of improving real-world decision making at scale.
