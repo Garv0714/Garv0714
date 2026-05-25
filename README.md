@@ -1,94 +1,151 @@
-# Garv Sharma
+<h1 align="center">Hi 👋, I'm Garv Sharma</h1>
 
-<h3 align="left">
-AI • Full-Stack • Predictive Analytics • Intelligent Systems
+<h3 align="center">
+AI • Full-Stack • Analytics • Intelligent Systems
 </h3>
 
-<p align="left">
-Building platforms where data becomes decisions, dashboards become intelligence, and technology creates real-world impact.
+<p align="center">
+Building AI-powered analytics platforms, scalable dashboard systems, and intelligent full-stack applications focused on real-world impact.
 </p>
 
 ---
 
-## Who Am I?
+## 🚀 About Me
 
-I’m a B.Tech student at MAIT passionate about building AI-powered analytics platforms, scalable dashboard systems, and modern full-stack applications focused on solving meaningful real-world problems.
-
-My interests lie at the intersection of:
-
-- Artificial Intelligence
-- Predictive Analytics
-- Humanitarian Technology
-- Intelligent Workflow Systems
-- Data Visualization
-- Full-Stack Product Engineering
-- Geospatial Intelligence
-- Real-Time Analytics
-
-I enjoy transforming raw data, fragmented workflows, and complex systems into intuitive products that feel modern, scalable, and impactful.
+🎓 B.Tech student at MAIT  
+🧠 Passionate about AI-powered analytics systems and scalable product engineering  
+⚡ Building intelligent dashboards, predictive analytics platforms, and modern full-stack applications  
+🌍 Interested in humanitarian technology, geospatial intelligence, and real-time analytics systems  
 
 ---
 
-# Featured Projects
+# 🛠 Tech Stack
+
+## Languages
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,ts,js,c,cpp,sql" />
+</p>
+
+---
+
+## Frontend
+
+<p>
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind" />
+</p>
+
+---
+
+## Backend & Database
+
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express,postgresql" />
+</p>
+
+<p>
+<img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" />
+</p>
+
+---
+
+## AI / Analytics
+
+<p>
+<img src="https://img.shields.io/badge/Machine%20Learning-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
+<img src="https://img.shields.io/badge/NLP-4B0082?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Predictive%20Analytics-0A66C2?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Data%20Visualization-20B2AA?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+</p>
+
+---
+
+## Tools & Platforms
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel" />
+</p>
+
+<p>
+<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
+<img src="https://img.shields.io/badge/PyCharm-000000?style=for-the-badge&logo=pycharm&logoColor=white" />
+</p>
+
+---
+
+# 🌟 Featured Projects
 
 ## 🧠 Asha Intelligence
 
-AI-powered humanitarian intelligence platform designed to predict child hunger-risk zones and support smarter intervention systems using predictive analytics, geospatial intelligence, and intelligent recommendation workflows.
+AI-powered humanitarian intelligence platform designed to predict child hunger-risk zones using predictive analytics, geospatial intelligence, and intelligent recommendation workflows.
 
-### Core Features
-
-- National intelligence dashboard
+### Features
 - Predictive hunger-risk forecasting
 - Interactive geospatial heatmaps
 - NGO resource allocation simulator
 - AI-generated intervention insights
-- Real-time analytics visualization
 - District-level intelligence systems
-- Executive presentation mode
+- Real-time analytics dashboards
 
-### Tech Stack
-
-Next.js • TypeScript • TailwindCSS • Node.js • PostgreSQL • Prisma ORM • React Leaflet • Recharts • Framer Motion • Vercel
-
-### Links
+### Tech
+Next.js • TypeScript • TailwindCSS • PostgreSQL • Prisma • Recharts • React Leaflet • Framer Motion
 
 🔗 Live Demo  
 https://asha-intelligence-brown.vercel.app/
 
-🔗 GitHub Repository  
+🔗 Repository  
 https://github.com/Garv0714/asha-intelligence
 
 ---
 
 ## 🍽️ NourishIQ
 
-AI-powered nutrition intelligence platform using predictive analytics and district-level insights to identify child hunger-risk zones and support earlier intervention systems.
+AI-powered nutrition intelligence platform using predictive analytics and district-level insights to identify hunger-risk zones and support earlier intervention systems.
 
-### Core Features
-
+### Features
 - Nutrition-risk analytics
 - Predictive intervention workflows
-- School intelligence monitoring
 - AI-powered reports
 - District trend analysis
 - Real-time dashboards
 
-### Links
-
 🔗 Live Demo  
 https://app-booa5k99m1vl-vitesandbox.sandbox.medo.dev
 
-🔗 GitHub Repository  
+🔗 Repository  
 https://github.com/Garv0714/nourishiq
+
+---
+
+## 💼 CompIQ
+
+AI-powered compensation intelligence platform inspired by Levels.fyi and modern analytics systems.
+
+### Features
+- Compensation analytics dashboard
+- Dynamic salary filtering
+- Company intelligence pages
+- Role distribution charts
+- AI-generated compensation insights
+- Full-stack analytics APIs
+
+### Tech
+Next.js • TypeScript • Prisma • PostgreSQL • TailwindCSS • Recharts • Vercel
+
+🔗 Live Demo  
+https://compiq-lake.vercel.app
+
+🔗 Repository  
+https://github.com/Garv0714/compiq
 
 ---
 
 ## 🤖 AI Chatbot
 
-A conversational AI chatbot built using Python, NLP techniques, and deep learning concepts focused on intelligent text-based interaction systems.
+Conversational AI chatbot built using Python, NLP techniques, and deep learning concepts.
 
 ### Tech
-
 Python • NLP • Deep Learning
 
 🔗 Repository  
@@ -101,76 +158,55 @@ https://github.com/Garv0714/AI_Chatbot
 Deep learning-based image captioning system using CNN + RNN architecture to generate contextual captions from images.
 
 ### Tech
-
-Python • CNN • RNN • Deep Learning • Jupyter Notebook
+Python • CNN • RNN • Deep Learning
 
 🔗 Repository  
 https://github.com/Garv0714/ImageCaptioning_Project
 
 ---
 
-# Tech Arsenal
+# 📈 GitHub Stats
 
-## Languages
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=Garv0714&show_icons=true&theme=tokyonight" />
+</p>
 
-Python • TypeScript • JavaScript • SQL • C • C++
+<p align="center">
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Garv0714&theme=tokyonight" />
+</p>
 
----
-
-## Frontend
-
-React • Next.js • TailwindCSS • Framer Motion
-
----
-
-## Backend
-
-Node.js • Express.js • PostgreSQL • Prisma ORM
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Garv0714&layout=compact&theme=tokyonight" />
+</p>
 
 ---
 
-## AI / Analytics
-
-Machine Learning • NLP • Predictive Analytics • Statistical Modeling • Data Visualization • Power BI
-
----
-
-## Tools & Platforms
-
-Git • GitHub • VS Code • Jupyter • PyCharm • Vercel
-
----
-
-# Current Focus
-
-Currently exploring and building:
+# 🎯 Current Focus
 
 - AI-powered analytics systems
 - Intelligent dashboards
-- Real-time monitoring platforms
 - Predictive intelligence engines
-- Scalable product architectures
-- Humanitarian and enterprise technology solutions
-- Modern UI/UX systems
-- Hackathon-driven rapid product development
+- Real-time monitoring platforms
+- Scalable full-stack architectures
+- Humanitarian technology systems
+- Modern product engineering
 
 ---
 
-# Philosophy
-
-I believe great technology should not only be technically strong but also meaningful, accessible, and capable of improving real-world decision making at scale.
-
----
-
-# Connect With Me
+# 🌍 Connect With Me
 
 📍 Delhi, India
 
-📧 Email  
-garvsharma9847@gmail.com
+📧 garvsharma9847@gmail.com
 
 🔗 LinkedIn  
 https://www.linkedin.com/in/garv-sharma-1407-
 
 🔗 GitHub  
 https://github.com/Garv0714
+
+---
+
+# ⚡ Philosophy
+
+I believe great technology should not only be technically strong but also meaningful, scalable, and capable of improving real-world decision making.
